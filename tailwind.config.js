@@ -1,0 +1,63 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        display: [
+          'Neofolism',
+          'Space Grotesk',
+          'Syne',
+          'Plus Jakarta Sans',
+          'Noto Sans Devanagari',
+          'Noto Sans Kannada',
+          'Noto Sans Malayalam',
+          'Noto Sans Tamil',
+          'Noto Sans Telugu',
+          'Nirmala UI',
+          'sans-serif',
+        ],
+        sans: [
+          'SK-Modernist',
+          'Plus Jakarta Sans',
+          'Inter',
+          'Noto Sans Devanagari',
+          'Noto Sans Kannada',
+          'Noto Sans Malayalam',
+          'Noto Sans Tamil',
+          'Noto Sans Telugu',
+          'Nirmala UI',
+          'system-ui',
+          'sans-serif',
+        ],
+        mono: [
+          'JetBrains Mono',
+          'Fira Code',
+          'Noto Sans Devanagari',
+          'Noto Sans Kannada',
+          'Noto Sans Malayalam',
+          'Noto Sans Tamil',
+          'Noto Sans Telugu',
+          'monospace',
+        ],
+      },
+      colors: {
+        cyber: {
+          black: '#030305',
+          void: '#07070B',
+          obsidian: '#0D0D14',
+          surface: '#13131E',
+          amethyst: '#8B5CF6',
+          amethystBright: '#A855F7',
+          amethystSoft: '#C084FC',
+          cyan: '#00F0FF',
+          cyanMid: '#22D3EE',
+          cyanSoft: '#67E8F9',
+          magenta: '#FF2A6D',
+        },
+      },
+    },
+  },
+  plugins: [],
+}

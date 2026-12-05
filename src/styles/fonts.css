@@ -1,0 +1,69 @@
+/* Local @font-face declarations for Neofolism (Display) & SK-Modernist (Body/UI)
+   Drop custom .woff2/.otf/.ttf files into public/fonts/ to load them automatically;
+   when absent, Google/system fallbacks render cleanly across Latin and Indic scripts. */
+
+@font-face {
+  font-family: 'Neofolism';
+  src:
+    local('Neofolism Bold'),
+    local('Neofolism'),
+    url('/fonts/Neofolism-Bold.woff2') format('woff2'),
+    url('/fonts/Neofolism.woff2') format('woff2'),
+    url('/fonts/Neofolism.otf') format('opentype'),
+    url('/fonts/Neofolism.ttf') format('truetype');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SK-Modernist';
+  src:
+    local('SK-Modernist Regular'),
+    local('SK-Modernist'),
+    url('/fonts/SK-Modernist-Regular.woff2') format('woff2'),
+    url('/fonts/SK-Modernist.woff2') format('woff2'),
+    url('/fonts/SK-Modernist-Regular.otf') format('opentype'),
+    url('/fonts/SK-Modernist-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SK-Modernist';
+  src:
+    local('SK-Modernist Medium'),
+    url('/fonts/SK-Modernist-Medium.woff2') format('woff2'),
+    url('/fonts/SK-Modernist-Medium.otf') format('opentype'),
+    url('/fonts/SK-Modernist-Medium.ttf') format('truetype');
+  font-weight: 500 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SK-Modernist';
+  src:
+    local('SK-Modernist Bold'),
+    url('/fonts/SK-Modernist-Bold.woff2') format('woff2'),
+    url('/fonts/SK-Modernist-Bold.otf') format('opentype'),
+    url('/fonts/SK-Modernist-Bold.ttf') format('truetype');
+  font-weight: 700 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-display:
+    'Neofolism', 'Space Grotesk', 'Syne', 'Plus Jakarta Sans', 'Noto Sans Devanagari',
+    'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Tamil', 'Noto Sans Telugu',
+    'Nirmala UI', sans-serif;
+  --font-sans:
+    'SK-Modernist', 'Plus Jakarta Sans', 'Inter', 'Noto Sans Devanagari',
+    'Noto Sans Kannada', 'Noto Sans Malayalam', 'Noto Sans Tamil', 'Noto Sans Telugu',
+    'Nirmala UI', system-ui, sans-serif;
+  --font-mono:
+    'JetBrains Mono', 'Fira Code', 'Noto Sans Devanagari', 'Noto Sans Kannada',
+    'Noto Sans Malayalam', 'Noto Sans Tamil', 'Noto Sans Telugu', monospace;
+}
